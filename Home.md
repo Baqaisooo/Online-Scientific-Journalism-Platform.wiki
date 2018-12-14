@@ -1,19 +1,19 @@
 Welcome to the Online-Scientific-Journalism-Platform wiki!
 
-# supporting Arabic and English language
+# supporting Arabic(RTL) and English(LTR) languages
 
 ![](https://i.imgur.com/nJr9vUA.png)
 
 # to use this web app, you have to follow these steps:
 
-### at the beginning we recommend you to make virtual environment for this project
+### at the beginning we recommend you to make a virtual environment for this project
 `virtualenv <environment_name> --no-site-packages`
 
-**environment_name **=> name it what ever you want
+**environment_name **=> name it whatever you want
 
 ### activate the environment
 
-### back to the <environment_name> file. Now get this project py downloading or cloning it but the unzipped folder that directly contain project folders and files here
+### back to the <environment_name> file. Now get this project by downloading or cloning it but the unzipped folder that directly contains project folders and files here
 
 ### Now run this to get all dependencies
 `pip install -r requirements.txt`
@@ -23,7 +23,7 @@ Welcome to the Online-Scientific-Journalism-Platform wiki!
 then
 `python manage.py migrate`
 
-now create super user to get to admin site
+now create superuser to get to admin site
 `python manage.py createsuperuser`
 
 ### finally run server
